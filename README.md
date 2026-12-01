@@ -1,29 +1,20 @@
-# Welcome to your Lovable project
+# Adviksham Packaging Studio
 
-This project was built with [Lovable](https://lovable.dev).
+A multi-page printing and packaging website built with TanStack Start, React, TypeScript, and Tailwind CSS.
 
-## Build with Lovable
+## Pages
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Home, About, Services, Products, Portfolio, Process, Gallery, Contact, and a demo admin area.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+## Demo data
 
-## Development
+Bundled sample content and photography are included. Contact submissions and admin edits stay in the current browser only. The admin sign-in is a demonstration, not secure access control, and changes are not shared with other visitors.
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## Run locally
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+bun install
+bun run dev
 ```
 
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+Run the existing route test with `bun run test`.

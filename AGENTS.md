@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Keep this workspace's TanStack Start bootstrap and pinned TanStack dependency versions when integrating repositories, because the preview and deployment runtime depend on them.
+- Keep static sample content and demo admin data browser-local when the source has no production data service, and label admin behavior as a demo because it is not secure or shared.

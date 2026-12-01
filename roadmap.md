@@ -1,0 +1,3 @@
+- [ ] Integrate the repository's pages, bundled photos, styles, sample content, and demo admin into this workspace.
+- [ ] Verify public navigation, portfolio filtering, enquiry save/read, and demo admin interactions.
+- [ ] Package the migrated project as a clean downloadable ZIP and inspect its contents.

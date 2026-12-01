@@ -1,0 +1,19 @@
+{
+  "source": "https://github.com/vicky0700018/adviksham-packaging-studio-f31a395b",
+  "capabilities": [
+    {"capability":"code","source":"Public GitHub repository; existing TanStack Start React app","outcome":"migrate into this workspace","status":"pending","next_action":"Copy the site's routes, components, styles, and sample content while preserving this workspace's pinned framework versions."},
+    {"capability":"schema","source":"No database schema or provider detected","outcome":"none","status":"verified","next_action":"No database schema to migrate."},
+    {"capability":"records","source":"Bundled static sample content and browser-local demo submissions; no production export present","outcome":"migrate bundled demo content only","status":"pending","next_action":"Preserve bundled sample content and local-only demo behavior; no production data import is available or indicated."},
+    {"capability":"auth identities","source":"Frontend-only demo login; no identity provider or real user store detected","outcome":"none","status":"verified","next_action":"No user identity migration applies."},
+    {"capability":"authorization","source":"Frontend-only sessionStorage demo flag","outcome":"preserve demo-only behavior","status":"pending","next_action":"Keep admin access clearly marked as a local demo, not secure authorization."},
+    {"capability":"uploaded file bytes","source":"Eight bundled packaging photography assets","outcome":"migrate","status":"pending","next_action":"Copy the bundled assets and verify they render."},
+    {"capability":"external providers","source":"No external provider integrations detected","outcome":"none","status":"verified","next_action":"No provider migration required."},
+    {"capability":"public endpoints","source":"No application endpoints detected","outcome":"none","status":"verified","next_action":"No public endpoints detected."},
+    {"capability":"callbacks","source":"No callbacks detected","outcome":"none","status":"verified","next_action":"No callbacks detected."},
+    {"capability":"webhooks","source":"No webhooks detected","outcome":"none","status":"verified","next_action":"No webhooks detected."},
+    {"capability":"schedules","source":"No scheduled jobs detected","outcome":"none","status":"verified","next_action":"No scheduled jobs detected."},
+    {"capability":"secrets","source":"No required variables or credentials detected","outcome":"none","status":"verified","next_action":"No secrets required for the preview."},
+    {"capability":"cutover","source":"No live provider or production endpoint identified","outcome":"not applicable","status":"verified","next_action":"No production cutover requested."},
+    {"capability":"verification","source":"Public pages, portfolio filtering, enquiry form, demo admin","outcome":"verify after migration","status":"pending","next_action":"Verify routes, assets, filtering, enquiry save/read, and demo admin interactions."}
+  ]
+}
